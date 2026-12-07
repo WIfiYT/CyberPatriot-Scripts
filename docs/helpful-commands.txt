@@ -1,0 +1,16 @@
+# Helpful Commands (CyberPatriot)
+
+sudo rm <filepath>          - Delete with administrator privileges
+rm <filepath>               - Delete file or folder
+sudo ufw enable             - Enable the firewall
+sudo ufw status             - Check firewall status
+cat <filepath>              - Show contents of a file
+ls <path>                   - List directory contents
+sudo chmod <###> <filepath> - Change file permissions
+sudo apt update             - Update package lists (Ubuntu/Debian)
+sudo apt upgrade            - Upgrade packages (Ubuntu/Debian)
+sudo deluser <username>     - Delete a user
+
+Tips:
+- Commands starting with "sudo" require administrator privileges.
+- "cat" is used to read (and sometimes create) text files directly in the terminal.
